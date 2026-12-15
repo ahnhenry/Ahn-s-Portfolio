@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project four | My portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+<main>
+<section>
+<h2>Random Forest Model for Wisconsin Diagnostic Breast Cancer Dataset</h2>
+<div class="grid">
+<img class="viewer" src="images/WDBC/final_project_presentation.png" alt="Project four, picture 1">
+<div class="thumbs">
+    <button aria-pressed="true"><img class="thumb" src="images/WDBC/final_project_presentation.png" alt="Project four, picture 1"></button>
+    <button aria-pressed="false"><img class="thumb" src="images/WDBC/comparison.jpg" alt="Project four, picture 2"></button>
+    <button aria-pressed="false"><img class="thumb" src="images//WDBC/SHAP.jpg" alt="Project four, picture 3"></button></div>
+<article class="tile"><div><h3>About this project</h3><span class="when">Machine Learning & Research</span>
+    <p>Python Sckit-Learn | Pandas | NumPy | Matplotlib </p>
+    <p>- Designed a full ML pipeline from scratch: EDA, skew/log transformations, correlation analysis, feature scaling, and a PCA vs. no-PCA comparison to evaluate trade-offs between dimensionality reduction and interpretability<br>
+- Achieved 92.8% malignant recall and 97.3% accuracy with Random Forest, outperforming a Decision Tree baseline (90.4% recall, 92.9% accuracy) while preserving feature-level interpretability<br>
+- Applied SHAP (TreeExplainer) to explain individual predictions and identify the most influential features (e.g., perimeter, concave points, texture), critical for a diagnostic tool where clinicians need to trust and audit model decisions<br>
+- Tested cross-domain generalization by applying the same Random Forest approach to the UCI Spambase dataset (58 features, 4,601 emails), reaching 94.8% accuracy and precision<br>
+</p>
+<p style="text-align: center; font-style: italic; font-size: smaller;">This project was conducted using 'Breast Cancer Diagnosis and Prognosis via Linear Programming' by William H. Wolberg, et al.(1995) as a basis.</p>
+</div></article>
+<p><a class="btn" href="projects.html">Back to projects</a></p>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

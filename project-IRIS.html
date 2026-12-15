@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iris. Magazine | My portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+<main>
+<section>
+<h2>iris. Magazine</h2>
+<div class="grid">
+<img class="viewer" src="images/IRIS/Home-guest.png" >
+<div class="thumbs">
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/Home-guest.png">
+    </button>
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/category-feed.png">
+    </button>
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/editoor-feed.png">
+    </button>
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/editor-appilcation.png">
+    </button>
+        <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/issues-page.png">
+    </button>
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/newarticle.png">
+    </button>
+    <button aria-pressed="true">
+        <img class="thumb" src="images/IRIS/signin.png">
+    </button>
+</div>
+<article class="tile"><div><h3>About this project</h3><span class="when">Web</span>
+<p>HTML/CSS | JavaScript | Python Flask | SQLite</p>
+<p>Designed 'iris', a full-stack online magazine platform built with Flask and SQLite.<br>
+- Implemented a multi-role authentication system (admin, editor, applicant) with Argon2 password hashing for secure credential storage, including password hashing.<br>
+- Enforced session-based access control on every protected route, ensuring role verification before granting access to editorial or admin functionality. <br>
+- Prevented SQL injection throughout the application using parameterized queries exclusively. <br>
+- Built an end-to-end editorial pipeline where editors draft and submit articles for admin review before publication, with rich-text editing, base64 image extraction, and server-side file storage. <br>
+- Engineered an email subscription system using Flask-Mail with automated notifications on article publication, SMTP confirmation flows, and a self-service unsubscribe system. </p></div></article>
+<p><a class="btn" href="projects.html">Back to projects</a> <a class="btn" href="https://github.com/ahnhenry/iris_magazine">GitHub</a></p>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
